@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" type="module" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="todo-card" aria-label="Todo list app">
+        <header class="todo-header">
+          <div>
+            <p class="eyebrow">List of daily activities</p>
+            <h1>Todo List</h1>
+          </div>
+          <p class="subtitle">Stay on top of your day.</p>
+        </header>
+
+        <form id="todo-form" class="todo-form">
+          <input id="todo-input" type="text" placeholder="What needs to get done?" autocomplete="off" />
+          <button type="submit">Add</button>
+        </form>
+
+        <ul id="todo-list" class="todo-list"></ul>
+      </section>
+    </main>
+  </body>
+</html>
